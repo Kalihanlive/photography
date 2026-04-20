@@ -1,0 +1,94 @@
+body {
+	background-color: DarkGray;
+}
+
+/*Top navigation bar*/
+ul.topnav {
+  display: flex;
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  background-color: #333333;
+}
+
+/* Style links in topnav */
+ul.topnav li a {
+  display: block;
+  color: #f1f1f1;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+/* Change color on hover */
+ul.topnav li a:hover {
+  background-color: #dddddd;
+  color: black;
+}
+
+/*heading1*/
+h1 {
+	color: GhostWhite;
+	font-family; courier;
+	border: 2px solid white;
+	background-color: DarkGray;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	padding: 10px; /*the space between the text and the border 🖾*/
+	margin: 20px; /*the space outside of the border ⛶*/
+	text-align: center;
+}
+
+/*heading2*/
+h2 {
+	color: LightGray;
+	font-family: courier;
+	border: 2px solid white;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	padding: 10px; /*the space between the text and the border 🖾*/
+}
+
+/*paragraph styling*/
+p {
+	color: GhostWhite;
+	font-family: verdana;
+	border: 2px solid white;
+	padding: 10px; /*the space between the text and the border 🖾*/
+	margin: 20px; /*the space outside of the border ⛶*/
+	background-color: SlateGray;
+}
+
+/*styling for asset 'ai'*/
+ai {
+	color: Maroon;
+}
+
+/*Image gallery styling*/
+div.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+}
+
+div.gallery-item {
+  margin: 5px;
+  border: 1px solid #333333;
+  width: 400px;
+}
+
+div.gallery-item:hover {
+  border: 1px solid #777;
+}
+
+div.gallery-item img {
+  width: 100%;
+  height: auto;
+}
+
+div.gallery-item div.description {
+  padding: 10px;
+  text-align: center;
+  background-color: SlateGray;
+}
